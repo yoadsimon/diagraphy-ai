@@ -1,0 +1,12 @@
+{
+  "depth": 0,
+  "title": "ETL Pipeline",
+  "description": "Main ETL pipeline orchestrator that extracts data from API, transforms it, and loads to SQLite",
+  "node_count_min": 5,
+  "node_count_max": 8,
+  "phases": ["Extract", "Transform", "Load"],
+  "clickable_nodes": ["extract_from_api", "transform_data", "load_to_sqlite"],
+  "has_decision_nodes": true,
+  "expected_keywords": ["extract", "transform", "load", "API", "database", "SQLite"],
+  "mermaid_syntax_valid": true
+}

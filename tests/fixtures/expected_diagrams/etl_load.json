@@ -1,0 +1,13 @@
+{
+  "depth": 1,
+  "title": "Load Phase",
+  "description": "Load data into SQLite database",
+  "node_count_min": 4,
+  "node_count_max": 7,
+  "phases": ["Connect Database", "Insert Records"],
+  "clickable_nodes": [],
+  "has_decision_nodes": true,
+  "expected_keywords": ["database", "SQLite", "connect", "insert", "records"],
+  "expected_functions": ["connect_database", "insert_records"],
+  "mermaid_syntax_valid": true
+}

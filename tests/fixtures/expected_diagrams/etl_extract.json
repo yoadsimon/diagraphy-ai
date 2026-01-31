@@ -1,0 +1,13 @@
+{
+  "depth": 1,
+  "title": "Extract Phase",
+  "description": "Extract data from API source",
+  "node_count_min": 4,
+  "node_count_max": 7,
+  "phases": ["Fetch API", "Parse Response"],
+  "clickable_nodes": [],
+  "has_decision_nodes": true,
+  "expected_keywords": ["API", "fetch", "parse", "JSON", "response"],
+  "expected_functions": ["fetch_api_data", "parse_json_response"],
+  "mermaid_syntax_valid": true
+}
