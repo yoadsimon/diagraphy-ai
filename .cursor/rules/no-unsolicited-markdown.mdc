@@ -1,0 +1,25 @@
+---
+description: Never create markdown files unless user explicitly requests them
+alwaysApply: true
+---
+
+# No Unsolicited Markdown Files
+
+**NEVER** create `.md` files unless the user explicitly asks for them.
+
+## Examples
+
+❌ **DON'T DO THIS:**
+- Creating `README.md` after setting up a project
+- Creating `CHANGELOG.md` proactively
+- Creating `CONTRIBUTING.md` without being asked
+- Creating documentation files as part of another task
+
+✅ **DO THIS:**
+- Only create `.md` files when user says "create a README" or similar
+- Ask if user wants documentation instead of creating it
+- Focus on code deliverables unless docs are requested
+
+## Why This Rule Exists
+
+Users prefer to control when documentation is created. Unsolicited markdown files clutter the project and may not match the user's documentation standards or preferences.

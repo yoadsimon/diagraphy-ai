@@ -1,0 +1,49 @@
+---
+description: Always run tests in parallel with pytest-xdist
+alwaysApply: true
+---
+
+# Parallel Test Execution
+
+Always run tests in parallel using pytest-xdist for faster execution.
+
+## Running Tests
+
+**Default command:**
+
+```bash
+pytest -n auto
+```
+
+This auto-detects CPU cores and distributes tests across workers.
+
+## Common Usage
+
+```bash
+# Run all tests in parallel
+pytest -n auto
+
+# Run specific test file in parallel
+pytest -n auto tests/test_etl_example.py
+
+# Run specific test class in parallel
+pytest -n auto tests/test_etl_example.py::TestMermaidSyntax
+
+# Combine with markers
+pytest -n auto -m "not slow"
+
+# Specify exact worker count
+pytest -n 4
+```
+
+## Why Parallel
+
+- 4-8x faster execution on multi-core systems
+- Tests remain independent and isolated
+- Each worker runs in its own process
+
+## Important Notes
+
+- Tests must be independent (no shared state)
+- May hit API rate limits with many concurrent requests
+- Use serial execution (`pytest` without `-n`) for debugging
